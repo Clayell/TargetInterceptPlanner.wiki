@@ -1,4 +1,4 @@
-# FAQs
+# Frequently Asked Questions
 
 ### What does changing the reference time do?
 

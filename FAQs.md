@@ -9,6 +9,7 @@ The reference time switches numerous different mechanics between using the Launc
 * The parking orbit in the map view
   * The phasing angle in the map view
 * The transfer orbit in the map view
+* The maximum flight time
 
 ### Why doesn't my target launch azimuth/inclination match the next window azimuth/inclination?
 

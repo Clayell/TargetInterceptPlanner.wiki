@@ -1,0 +1,1 @@
+[Apollo lunar landing launch window: The controlling factors and constraints](https://www.nasa.gov/history/afj/launchwindow/lw1.html) (from Blackbird)

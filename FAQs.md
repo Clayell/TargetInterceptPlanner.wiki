@@ -2,7 +2,7 @@
 
 ### How is this mod different from [TWP](https://github.com/Nazfib/TransferWindowPlanner)/[TWP2](https://github.com/Nazfib/TransferWindowPlanner2)?
 
-There is no overlap between TIP and TWP/TWP2, and I recommend that both TIP and TWP2 are installed, as they fill different niches. TIP handles the transfer to a satellite that is orbiting around the celestial body on which you are currently on, while TWP/TWP2 handles the transfer to a satellite that is orbiting the parent body of the celestial body on which you are currently on. For example, when you're sitting on Earth, TIP will handle the transfer to a satellite in orbit of Earth, and TWP/TWP2 will handle the transfer to a satellite in orbit of the Sun.
+There is no overlap between TIP and TWP/TWP2, and I recommend that both TIP and TWP2 are installed, as together they will fill most of your transfer needs. TIP handles the transfer to a satellite that is orbiting around the celestial body on which you are currently on, while TWP/TWP2 handles the transfer to a satellite that is orbiting the parent body of the celestial body on which you are currently on. For example, when you're sitting on Earth, TIP will handle the transfer to a satellite in orbit of Earth, and TWP/TWP2 will handle the transfer to a satellite in orbit of the Sun.
 
 ### What does changing the reference time do?
 

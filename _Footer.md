@@ -1,0 +1,1 @@
+Wiki for Target Intercept Planner (TIP). Please put all bug reports in the [issues](https://github.com/Clayell/TargetInterceptPlanner/issues) section, with logs and screenshots.

@@ -4,4 +4,4 @@
 
 
 
-###### If this mod runs into an error, one should call it TIPsy! (thanks blackbird)
+###### If this mod runs into an error, one should call it TIPsy! - blackbird

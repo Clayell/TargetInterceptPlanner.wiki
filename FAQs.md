@@ -4,6 +4,10 @@
 
 There is no overlap between TIP and TWP/TWP2, and I recommend that both TIP and TWP2 are installed, as together they will fill most of your transfer needs. TIP handles the transfer to a satellite that is orbiting around the celestial body on which you are currently on, while TWP/TWP2 handles the transfer to a satellite that is orbiting the parent body of the celestial body on which you are currently on. For example, when you're sitting on Earth, TIP will handle the transfer to a satellite in orbit of Earth, and TWP/TWP2 will handle the transfer to a satellite in orbit of the Sun.
 
+### How is this mod different from [Astrogator](https://github.com/HebaruSan/Astrogator)?
+
+Personally, I've never been a big fan of Astrogator. It seems to be consistently lacking on customization, information to tell you what to do, and visualizations of your maneuvers. For interplanetary trajectories, I would recommend TWP2 as mentioned above, and for maneuvers within the same SOI I would (obviously) recommend TIP.
+
 ### What does changing the reference time do?
 
 The reference time switches numerous different mechanics between using the Launch Now window, the Next Launch Window, and the Extra Launch Window. These mechanics include:
